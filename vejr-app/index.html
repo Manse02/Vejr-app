@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vejr App</title>
+  <script src="src/main.jsx" defer></script>
+
+</head>
+<body>
+  <div class="app" id="app">
+    <header>
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <div class="title">Vejr App</div>
+          <div class="small">Aktuelt vejr med OpenWeatherMap</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="input">
+          <input id="cityInput" type="text" placeholder="Søg efter by" />
+          <button id="searchBtn">Søg</button>
+        </div>
+        <button class="secondary" id="geoBtn" title="Brug min position">📍</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card" id="currentCard">
+        <div>
+          <div id="location">—</div>
+          <div class="temp" id="temp">—</div>
+          <div class="desc" id="desc">—</div>
+        </div>
+        <div class="weather-icon" id="iconWrap">
+          <!-- icon added by JS -->
+        </div>
+      </section>
+
+      <section id="details">
+        <div class="meta">
+          <div>Føles som: <span id="feels">—</span></div>
+          <div>Vind: <span id="wind">—</span></div>
+          <div>Fugtighed: <span id="hum">—</span></div>
+        </div>
+        <div style="margin-top:12px">
+          <label><input type="checkbox" id="unitToggle" /> Vis °F</label>
+        </div>
+        <div style="margin-top:10px" class="error" id="errorMsg"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="small">Data: OpenWeatherMap</div>
+      <div>
+        <button id="refreshBtn" class="secondary">Opdater</button>
+      </div>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
